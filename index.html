@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的AI学习助手</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">AI辅助网页开发与部署 实验作品</p>
+        <h1>我的AI学习助手网站</h1>
+        <p class="hero-text">
+          这是一个用于展示个人信息、整理学习任务、保存常用学习链接的小型个人网站。
+          网站使用 HTML、CSS、JavaScript 制作，可直接部署为公开链接。
+        </p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#todo">查看今日任务</a>
+          <a class="secondary-btn" href="#ai-record">查看AI使用记录示例</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <p class="card-title">今日学习提醒</p>
+        <h2 id="todayDate">加载中...</h2>
+        <p id="dailyMessage">正在生成今日提醒...</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel two-column" id="profile">
+        <div>
+          <p class="section-tag">个人主页</p>
+          <h2>个人信息展示</h2>
+          <p>
+            这个页面可以用来介绍自己，也可以作为课程实验中的“个人网站”进行展示。
+            你后面只需要把下面这些文字改成自己的真实信息即可。
+          </p>
+        </div>
+        <div class="info-grid">
+          <div class="info-item">
+            <span>姓名</span>
+            <strong>张贺</strong>
+          </div>
+          <div class="info-item">
+            <span>学校</span>
+            <strong>北京邮电大学</strong>
+          </div>
+          <div class="info-item">
+            <span>专业</span>
+            <strong>计算机科学与技术</strong>
+          </div>
+          <div class="info-item">
+            <span>目标</span>
+            <strong>学会用AI制作并部署网页</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="features">
+        <p class="section-tag">实用功能</p>
+        <h2>为什么这个网站适合作业展示</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>个人介绍</h3>
+            <p>满足“个人网站”的基本要求，老师打开后可以立刻看到你的主页内容。</p>
+          </article>
+          <article class="feature-card">
+            <h3>任务清单</h3>
+            <p>可以添加和勾选今日待办，展示网站具备交互功能，不只是静态页面。</p>
+          </article>
+          <article class="feature-card">
+            <h3>常用学习链接</h3>
+            <p>可以保存课程平台、搜索引擎、邮箱等常用入口，看起来更实用。</p>
+          </article>
+          <article class="feature-card">
+            <h3>AI记录展示</h3>
+            <p>专门留出区域展示本次实验中使用AI的方式，便于和实验报告呼应。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel two-column" id="todo">
+        <div>
+          <p class="section-tag">任务管理</p>
+          <h2>今日学习任务清单</h2>
+          <p>在输入框中写入任务后，点击“添加任务”即可保存到当前浏览器。</p>
+          <div class="todo-input-row">
+            <input id="taskInput" type="text" placeholder="例如：完成网页实验报告截图整理">
+            <button id="addTaskBtn">添加任务</button>
+          </div>
+          <p class="small-tip">提示：勾选任务后会自动保存在本机浏览器中。</p>
+        </div>
+        <div class="todo-list-wrap">
+          <ul id="taskList" class="todo-list"></ul>
+        </div>
+      </section>
+
+      <section class="panel two-column" id="links">
+        <div>
+          <p class="section-tag">快捷入口</p>
+          <h2>常用学习链接</h2>
+          <p>这些按钮可以改成你平时最常用的网站地址。</p>
+        </div>
+        <div class="link-grid">
+          <a href="https://www.bilibili.com/video/BV1b7411N798/?spm_id_from=333.337.search-card.all.click" target="_blank" rel="noreferrer">课程平台</a>
+          <a href="https://byrdocs.org/" target="_blank" rel="noreferrer">搜索资料</a>
+          <a href="https://wx.mail.qq.com/home/index?sid=zYZPSIybNGYuonBpAC81SAAA#/list/1/1" target="_blank" rel="noreferrer">电子邮箱</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer">代码托管</a>
+        </div>
+      </section>
+
+      <section class="panel" id="ai-record">
+        <p class="section-tag">AI辅助说明</p>
+        <h2>本次实验中的AI使用记录示例</h2>
+        <div class="record-grid">
+          <div class="record-card">
+            <h3>使用目的</h3>
+            <p>用AI协助完成网页结构设计、页面美化、功能补充和部署说明整理。</p>
+          </div>
+          <div class="record-card">
+            <h3>示例提示词</h3>
+            <p>“请帮我做一个适合大学课程实验提交的个人学习助手网站，要求简单、实用、易部署。”</p>
+          </div>
+          <div class="record-card">
+            <h3>生成结果</h3>
+            <p>得到一个包含个人介绍、任务清单、常用链接和AI实验记录区域的网站。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
